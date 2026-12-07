@@ -10,9 +10,7 @@ Stability • Performance • Flexibility
 
 [![Telegram](https://img.shields.io/badge/Telegram-@DevMado3ein-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/DevMado3ein)
 
-![Format](https://img.shields.io/badge/FORMAT-JSON-blue?style=flat-square)
-![Profiles](https://img.shields.io/badge/PROFILES-3-purple?style=flat-square)
-![Subscription](https://img.shields.io/badge/SUBSCRIPTION-ACTIVE-success?style=flat-square)
+[Telegram Channel](https://t.me/DevMado3ein) [![Telegram](https://img.shields.io/badge/TELEGRAM-JOIN_MY_CHANNEL-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/DevMado3ein)
 
 ---
 
