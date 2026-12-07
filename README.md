@@ -8,7 +8,6 @@ Stability • Performance • Flexibility
 
 [![Developer](https://img.shields.io/badge/Developer-@iMoh4mm4D-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mado3ein)
 
-[![Telegram](https://img.shields.io/badge/Telegram-@DevMado3ein-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/DevMado3ein)
 
 [![Telegram Channel](https://img.shields.io/badge/TELEGRAM-JOIN_MY_CHANNEL-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/DevMado3ein)
 
