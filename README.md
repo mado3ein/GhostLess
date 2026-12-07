@@ -1,27 +1,27 @@
 # 👻 GHOSTLESS
 
-<h3 align="center">Beyond Limits. Built for Connectivity.</h3>
+### Beyond Limits. Built for Connectivity.
 
-<p align="center">
-  <b>A new approach to optimized network configurations.</b>
-  <br>
-  Stability • Performance • Flexibility
-</p>
+\<p align="center">
+&#x20; \<b>A new approach to optimized network configurations.\</b>
+&#x20; \<br>
+&#x20; Stability • Performance • Flexibility
+\</p>
 
-<p align="center">
-  <a href="https://github.com/mado3ein">
-    <img src="https://img.shields.io/badge/Developer-@iMoh4mm4D-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Developer">
-  </a>
-  <a href="https://t.me/DevMado3ein">
-    <img src="https://img.shields.io/badge/Telegram-@DevMado3ein-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/mado3ein](https://github.com/mado3ein)">
+&#x20;   \<img src="[https://img.shields.io/badge/Developer-@iMoh4mm4D-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Developer-@iMoh4mm4D-7C3AED?style=for-the-badge\&logo=github\&logoColor=white)" alt="Developer">
+&#x20; \</a>
+&#x20; \<a href="[https://t.me/DevMado3ein](https://t.me/DevMado3ein)">
+&#x20;   \<img src="[https://img.shields.io/badge/Telegram-@DevMado3ein-229ED9?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-@DevMado3ein-229ED9?style=for-the-badge\&logo=telegram\&logoColor=white)" alt="Telegram">
+&#x20; \</a>
+\</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/FORMAT-JSON-blue?style=flat-square">
-  <img src="https://img.shields.io/badge/PROFILES-3-purple?style=flat-square">
-  <img src="https://img.shields.io/badge/SUBSCRIPTION-ACTIVE-success?style=flat-square">
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/FORMAT-JSON-blue?style=flat-square](https://img.shields.io/badge/FORMAT-JSON-blue?style=flat-square)" alt="Format">
+&#x20; \<img src="[https://img.shields.io/badge/PROFILES-3-purple?style=flat-square](https://img.shields.io/badge/PROFILES-3-purple?style=flat-square)" alt="Profiles">
+&#x20; \<img src="[https://img.shields.io/badge/SUBSCRIPTION-ACTIVE-success?style=flat-square](https://img.shields.io/badge/SUBSCRIPTION-ACTIVE-success?style=flat-square)" alt="Subscription">
+\</p>
 
 ---
 
@@ -33,27 +33,29 @@ Designed with flexibility, compatibility and different connection scenarios in m
 
 ## 🚀 FEATURES
 
-| Feature | Description |
-|:---|:---|
-| 🌍 Multiple Profiles | Multiple configuration collections |
-| ⚡ Optimized Options | Different connection configurations |
-| 🛡️ OOB Support | Dedicated OOB profile |
-| 🎯 Stable Profile | Stability-focused configurations |
-| 🔗 Unified Subscription | One subscription link |
-| 🔄 Easy Updates | Refresh through compatible clients |
-| 📦 JSON Format | Organized configuration files |
+| Feature                 | Description                         |
+| :---------------------- | :---------------------------------- |
+| 🌍 Multiple Profiles    | Multiple configuration collections  |
+| ⚡ Optimized Options     | Different connection configurations |
+| 🛡️ OOB Support         | Dedicated OOB profile               |
+| 🎯 Stable Profile       | Stability-focused configurations    |
+| 🔗 Unified Subscription | One subscription link               |
+| 🔄 Easy Updates         | Refresh through compatible clients  |
+| 📦 JSON Format          | Organized configuration files       |
 
 ## 📡 MAIN SUBSCRIPTION
 
-<p align="center">
-  <b>🔥 GHOSTLESS — ONE LINK. MULTIPLE PROFILES.</b>
-</p>
+\<p align="center">
+&#x20; \<b>🔥 GHOSTLESS — ONE LINK. MULTIPLE PROFILES.\</b>
+\</p>
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/mado3ein/GhostLess/main/Subscription/GHOSTLESS.json#Mado3ein">
-    <img src="https://img.shields.io/badge/🚀_GET_SUBSCRIPTION-CLICK_HERE-16A34A?style=for-the-badge" alt="Get Subscription">
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://raw.githubusercontent.com/mado3ein/GhostLess/main/Subscription/GHOSTLESS.json#Mado3ein](https://raw.githubusercontent.com/mado3ein/GhostLess/main/Subscription/GHOSTLESS.json#Mado3ein)">
+&#x20;   \<img src="[https://img.shields.io/badge/GET_SUBSCRIPTION-CLICK_HERE-16A34A?style=for-the-badge&logo=linktree&logoColor=white](https://img.shields.io/badge/GET_SUBSCRIPTION-CLICK_HERE-16A34A?style=for-the-badge\&logo=linktree\&logoColor=white)" alt="Get Subscription">
+&#x20; \</a>
+\</p>
+
+**Direct Subscription URL:**
 
 ```text
 https://raw.githubusercontent.com/mado3ein/GhostLess/main/Subscription/GHOSTLESS.json#Mado3ein
@@ -87,11 +89,11 @@ GHOSTLESS/
 
 ## 🎛️ CONFIGURATION PROFILES
 
-| Profile | Description |
-|:---|:---|
-| Ghost | Main configuration collection |
-| Ghost-OOB | OOB configuration profile |
-| Ghost-Stable | Stability-focused profile |
+| Profile      | Description                   |
+| :----------- | :---------------------------- |
+| Ghost        | Main configuration collection |
+| Ghost-OOB    | OOB configuration profile     |
+| Ghost-Stable | Stability-focused profile     |
 
 ## 🛠️ SUBSCRIPTION GENERATOR
 
@@ -114,22 +116,14 @@ Make sure Python is installed and the configuration files are placed in their ex
 
 ## 📬 CONNECT WITH ME
 
-<p align="center">
-  <a href="https://t.me/DevMado3ein">
-    <img src="https://img.shields.io/badge/TELEGRAM-JOIN_CHANNEL-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Join Telegram">
-  </a>
-</p>
+\<p align="center">   \<a href="[https://t.me/DevMado3ein](https://t.me/DevMado3ein)">     \<img src="[https://img.shields.io/badge/TELEGRAM-JOIN_MY_CHANNEL-229ED9?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/TELEGRAM-JOIN_MY_CHANNEL-229ED9?style=for-the-badge\&logo=telegram\&logoColor=white)" alt="Join Telegram Channel">   \</a> \</p>
 
-<p align="center">
-  <a href="https://github.com/mado3ein/GhostLess">
-    <img src="https://img.shields.io/badge/GITHUB-GHOSTLESS-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
+\<p align="center">   \<a href="[https://github.com/mado3ein/GhostLess](https://github.com/mado3ein/GhostLess)">     \<img src="[https://img.shields.io/badge/GITHUB-GHOSTLESS-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-GHOSTLESS-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Repository">   \</a> \</p>
 
-<p align="center">
-  <b>Developed & Maintained by</b>
-  <br>
-  <a href="https://github.com/mado3ein"><b>@iMoh4mm4D</b></a>
-  <br><br>
-  <i>Keep Connected. Stay Ghostless. 👻</i>
-</p>
+\<p align="center">
+&#x20; \<b>Developed & Maintained by\</b>
+&#x20; \<br>
+&#x20; \<a href="[https://github.com/mado3ein](https://github.com/mado3ein)">\<b>@iMoh4mm4D\</b>\</a>
+&#x20; \<br>\<br>
+&#x20; \<i>Keep Connected. Stay Ghostless. 👻\</i>
+\</p>
